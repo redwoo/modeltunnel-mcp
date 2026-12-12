@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.redwoo/modeltunnel",
+  "title": "ModelTunnel",
+  "description": "One API key for Claude, GPT, Gemini, DeepSeek, GLM, Qwen and more. Chat, list models and check balance as MCP tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://modeltunnel.ai",
+  "icons": [
+    {
+      "src": "https://modeltunnel.ai/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/redwoo/modeltunnel-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://modeltunnel.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your ModelTunnel API key, sent as a Bearer token. Create one at https://modeltunnel.ai/keys",
+          "isRequired": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "description": "ModelTunnel API key (starts with sk-mt-)",
+              "isRequired": true,
+              "isSecret": true,
+              "placeholder": "sk-mt-..."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
