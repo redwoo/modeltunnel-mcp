@@ -8,6 +8,10 @@ ModelTunnel's hosted MCP server lets Claude Code, Cursor, Codex, Cline, Roo Code
 - Transport: Streamable HTTP
 - Auth: `Authorization: Bearer sk-mt-...` — create a key at <https://modeltunnel.ai/keys>
 - Website: <https://modeltunnel.ai>
+- Registry: [`io.github.redwoo/modeltunnel`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.redwoo/modeltunnel)
+- Glama: [ModelTunnel connector](https://glama.ai/mcp/connectors/ai.modeltunnel/model-tunnel)
+
+[![ModelTunnel MCP connector](https://glama.ai/mcp/connectors/ai.modeltunnel/model-tunnel/badges/score.svg)](https://glama.ai/mcp/connectors/ai.modeltunnel/model-tunnel)
 
 ## Tools
 
