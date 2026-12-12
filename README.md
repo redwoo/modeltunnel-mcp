@@ -54,10 +54,10 @@ Add to the client's `mcp.json`:
 ```toml
 [mcp_servers.modeltunnel]
 url = "https://modeltunnel.ai/mcp"
-transport = "streamable-http"
-[http_headers]
-Authorization = "Bearer sk-mt-YOUR_KEY"
+bearer_token_env_var = "MODELTUNNEL_API_KEY"
 ```
+
+Then export `MODELTUNNEL_API_KEY=sk-mt-...` in the environment where Codex runs.
 
 ### Raw HTTP
 
